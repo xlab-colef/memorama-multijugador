@@ -198,7 +198,7 @@ class ConfettiEngine {
 
   burst(count = 100) {
     this.particles = [];
-    const colors = ["#d97736", "#06b6d4", "#f59e0b", "#fefae0", "#10b981", "#ec4899"];
+    const colors = ["#c81d25", "#eab308", "#0e7490", "#1c1917", "#ffffff", "#15803d"];
 
     for (let i = 0; i < count; i++) {
       this.particles.push({

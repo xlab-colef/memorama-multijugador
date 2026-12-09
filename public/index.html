@@ -14,6 +14,66 @@
   <!-- Canvas para confeti de victoria -->
   <canvas id="confetti-canvas"></canvas>
 
+  <!-- Escena Cultural Decorativa Cucapá (Fondo luminoso) -->
+  <div class="cucapa-backdrop" aria-hidden="true">
+    <!-- Sol (ñaj) animado en esquina superior derecha -->
+    <svg class="backdrop-sun" viewBox="0 0 180 180" fill="none">
+      <circle cx="90" cy="90" r="68" fill="#fef3c7" opacity="0.65" />
+      <g class="sun-rays">
+        <path d="M90 8 L96 28 L84 28 Z" fill="#eab308" />
+        <path d="M90 172 L96 152 L84 152 Z" fill="#eab308" />
+        <path d="M8 90 L28 84 L28 96 Z" fill="#eab308" />
+        <path d="M172 90 L152 84 L152 96 Z" fill="#eab308" />
+        <path d="M32 32 L49 42 L42 49 Z" fill="#c81d25" opacity="0.75" />
+        <path d="M148 148 L131 138 L138 131 Z" fill="#c81d25" opacity="0.75" />
+        <path d="M148 32 L138 49 L131 42 Z" fill="#c81d25" opacity="0.75" />
+        <path d="M32 148 L42 131 L49 138 Z" fill="#c81d25" opacity="0.75" />
+      </g>
+      <circle cx="90" cy="90" r="38" fill="#eab308" stroke="#c81d25" stroke-width="3" />
+      <circle cx="90" cy="90" r="28" fill="#fde047" opacity="0.75" />
+    </svg>
+
+    <!-- Rombos de chaquira y estrella (klaxp) flotantes en márgenes -->
+    <svg class="backdrop-diamond diamond-left" viewBox="0 0 100 100" fill="none">
+      <polygon points="50,6 94,50 50,94 6,50" fill="#ffffff" stroke="#c81d25" stroke-width="4" />
+      <polygon points="50,20 80,50 50,80 20,50" fill="#fef3c7" stroke="#eab308" stroke-width="3" />
+      <polygon points="50,34 66,50 50,66 34,50" fill="#0e7490" />
+      <circle cx="50" cy="50" r="5" fill="#ffffff" />
+    </svg>
+
+    <svg class="backdrop-diamond diamond-right" viewBox="0 0 100 100" fill="none">
+      <polygon points="50,8 92,50 50,92 8,50" fill="#ffffff" stroke="#0e7490" stroke-width="4" />
+      <polygon points="50,22 78,50 50,78 22,50" fill="#fef2f2" stroke="#c81d25" stroke-width="3" />
+      <polygon points="50,36 64,50 50,64 36,50" fill="#eab308" />
+    </svg>
+
+    <svg class="backdrop-diamond diamond-mid" viewBox="0 0 80 80" fill="none">
+      <polygon points="40,6 74,40 40,74 6,40" fill="#f0fdf4" stroke="#15803d" stroke-width="3" />
+      <polygon points="40,20 60,40 40,60 20,40" fill="#c81d25" />
+      <circle cx="40" cy="40" r="5" fill="#fef3c7" />
+    </svg>
+
+    <!-- Montañas, cactáceas y ondas del río (jawilx) en la base -->
+    <svg class="backdrop-landscape" viewBox="0 0 1440 220" preserveAspectRatio="none" fill="none">
+      <!-- Cerros lejanos cálidos -->
+      <path d="M0 155 Q180 85 360 135 T760 120 T1150 140 T1440 110 L1440 220 L0 220 Z" fill="#fef3c7" opacity="0.85" />
+      <path d="M0 175 Q240 120 480 160 T980 145 T1440 165 L1440 220 L0 220 Z" fill="#fde68a" opacity="0.55" />
+      <!-- Cactáceas tradicionales estilizadas en verde sauce -->
+      <g fill="#15803d" opacity="0.24">
+        <rect x="112" y="102" width="12" height="58" rx="6" />
+        <path d="M112 126 H98 Q92 126 92 119 V108" stroke="#15803d" stroke-width="8" stroke-linecap="round" fill="none" />
+        <path d="M124 120 H136 Q142 120 142 113 V103" stroke="#15803d" stroke-width="7" stroke-linecap="round" fill="none" />
+
+        <rect x="1310" y="96" width="12" height="64" rx="6" />
+        <path d="M1310 122 H1296 Q1290 122 1290 115 V105" stroke="#15803d" stroke-width="8" stroke-linecap="round" fill="none" />
+        <path d="M1322 130 H1334 Q1340 130 1340 123 V114" stroke="#15803d" stroke-width="7" stroke-linecap="round" fill="none" />
+      </g>
+      <!-- Corrientes del río (turquesa) -->
+      <path class="river-wave wave-back" d="M0 178 Q180 152 360 178 T720 178 T1080 178 T1440 178 L1440 220 L0 220 Z" fill="#0891b2" opacity="0.14" />
+      <path class="river-wave wave-front" d="M0 192 Q180 170 360 192 T720 192 T1080 192 T1440 192 L1440 220 L0 220 Z" fill="#0e7490" opacity="0.2" />
+    </svg>
+  </div>
+
   <div class="app-container">
     <!-- Barra Superior -->
     <header class="app-header">
@@ -53,12 +113,62 @@
     <!-- ============================================== -->
     <main id="screen-menu" class="screen active">
       <div class="hero-card">
-        <div class="hero-badge">Cultura y Lengua Indígena</div>
-        <h2 class="hero-title">Empareja las cartas y aprende la lengua Cucapá</h2>
-        <p class="hero-desc">
-          Encuentra las parejas relacionando la palabra tradicional Cucapá con su significado en español.
-          ¡Juega con amigos en línea, en el mismo dispositivo o practica en solitario!
-        </p>
+        <!-- Guarda geométrica tradicional inspirada en la chaquira Cucapá -->
+        <div class="chaquira-ribbon" aria-hidden="true">
+          <svg viewBox="0 0 960 22" preserveAspectRatio="none" fill="none">
+            <defs>
+              <pattern id="cucapa-chaquira" x="0" y="0" width="48" height="22" patternUnits="userSpaceOnUse">
+                <rect width="48" height="22" fill="#fcf9f4" />
+                <polygon points="24,2 34,11 24,20 14,11" fill="#c81d25" />
+                <polygon points="24,6 29,11 24,16 19,11" fill="#eab308" />
+                <circle cx="24" cy="11" r="2" fill="#1c1917" />
+                <polygon points="0,11 10,2 10,20" fill="#0e7490" />
+                <polygon points="48,11 38,2 38,20" fill="#0e7490" />
+                <circle cx="12" cy="11" r="2" fill="#15803d" />
+                <circle cx="36" cy="11" r="2" fill="#15803d" />
+              </pattern>
+            </defs>
+            <rect width="960" height="22" fill="url(#cucapa-chaquira)" />
+          </svg>
+        </div>
+
+        <div class="hero-top">
+          <div class="hero-intro">
+            <div class="hero-badge">Cultura y Lengua Indígena</div>
+            <h2 class="hero-title">Empareja las cartas y aprende la lengua Cucapá</h2>
+            <p class="hero-desc">
+              Encuentra las parejas relacionando la palabra tradicional Cucapá con su significado en español.
+              ¡Juega con amigos en línea, en el mismo dispositivo o practica en solitario!
+            </p>
+          </div>
+
+          <!-- Abanico ilustrativo de cartas y elementos Cucapá -->
+          <div class="hero-showcase" aria-hidden="true">
+            <div class="mini-card mini-card-left">
+              <svg viewBox="0 0 64 64" fill="none">
+                <circle cx="32" cy="30" r="16" fill="#eab308" stroke="#c81d25" stroke-width="2.5" />
+                <path d="M32 6V12M32 48V54M8 30H14M50 30H56M15 13L19 17M45 43L49 47M49 13L45 17M19 43L15 47" stroke="#c81d25" stroke-width="2.5" stroke-linecap="round" />
+              </svg>
+              <span>ñaj</span>
+            </div>
+            <div class="mini-card mini-card-center">
+              <svg viewBox="0 0 64 64" fill="none">
+                <polygon points="32,8 54,30 32,52 10,30" fill="#fef3c7" stroke="#eab308" stroke-width="2.5" />
+                <polygon points="32,16 46,30 32,44 18,30" fill="#c81d25" />
+                <circle cx="32" cy="30" r="5" fill="#ffffff" />
+              </svg>
+              <span>cucapá</span>
+            </div>
+            <div class="mini-card mini-card-right">
+              <svg viewBox="0 0 64 64" fill="none">
+                <path d="M10 42 Q22 30 34 40 T54 36" stroke="#0e7490" stroke-width="4" stroke-linecap="round" />
+                <path d="M10 28 Q22 18 34 26 T54 22" stroke="#0891b2" stroke-width="3.5" stroke-linecap="round" />
+                <circle cx="46" cy="14" r="5" fill="#eab308" />
+              </svg>
+              <span>jawilx</span>
+            </div>
+          </div>
+        </div>
 
         <!-- Pestañas de Modos de Juego -->
         <div class="mode-tabs" role="tablist">
